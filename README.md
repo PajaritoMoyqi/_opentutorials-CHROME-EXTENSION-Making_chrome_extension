@@ -1,0 +1,1 @@
+Codes written for practice with the video "FrequencyOf intro" by 생활코딩 at youtube. You can see original video at [here](https://opentutorials.org/course/2473/14086). Codes are originally written from 2020-09-17 to 2020-09-18. Archived at 2026-02-14.
